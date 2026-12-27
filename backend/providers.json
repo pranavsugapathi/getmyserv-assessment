@@ -1,0 +1,61 @@
+[{
+        "id": 1,
+        "name": "Sparkle Home",
+        "category": "Cleaning",
+        "city": "Dubai"
+    },
+    {
+        "id": 2,
+        "name": "Quick Fix",
+        "category": "Plumbing",
+        "city": "Sharjah"
+    },
+    {
+        "id": 3,
+        "name": "Cool Comfort",
+        "category": "AC Repair",
+        "city": "Dubai"
+    },
+    {
+        "id": 4,
+        "name": "Bright Electric",
+        "category": "Electrical",
+        "city": "Abu Dhabi"
+    },
+    {
+        "id": 5,
+        "name": "Move Easy",
+        "category": "Moving",
+        "city": "Dubai"
+    },
+    {
+        "id": 6,
+        "name": "Fresh Space",
+        "category": "Cleaning",
+        "city": "Sharjah"
+    },
+    {
+        "id": 7,
+        "name": "Aqua Care",
+        "category": "Plumbing",
+        "city": "Abu Dhabi"
+    },
+    {
+        "id": 8,
+        "name": "Arctic Air",
+        "category": "AC Repair",
+        "city": "Sharjah"
+    },
+    {
+        "id": 9,
+        "name": "Power Pro",
+        "category": "Electrical",
+        "city": "Dubai"
+    },
+    {
+        "id": 10,
+        "name": "Swift Movers",
+        "category": "Moving",
+        "city": "Abu Dhabi"
+    }
+]

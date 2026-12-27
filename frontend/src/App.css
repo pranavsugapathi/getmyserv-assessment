@@ -1,0 +1,175 @@
+/* Overall page layout */
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 32px 24px;
+}
+
+
+/* Page header */
+
+.page-header {
+    background: linear-gradient(135deg, #0f2942, #164e63);
+    color: white;
+    padding: 36px;
+    border-radius: 16px;
+    margin-bottom: 28px;
+}
+
+.page-header h1 {
+    font-size: 36px;
+    margin: 0 0 12px;
+    letter-spacing: -1px;
+}
+
+.page-header p {
+    color: #cbd5e1;
+    margin: 0;
+    line-height: 1.6;
+}
+
+
+/* Search and category filter */
+
+.filters {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.filters input,
+.filters select {
+    padding: 14px 16px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    background-color: white;
+    color: #1e293b;
+    min-width: 0;
+}
+
+.filters input {
+    flex: 1;
+}
+
+.filters select {
+    width: 220px;
+    cursor: pointer;
+}
+
+.filters input:focus,
+.filters select:focus {
+    outline: 2px solid #0891b2;
+    outline-offset: 2px;
+}
+
+
+/* Provider count */
+
+.result-count {
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+
+/* Responsive card layout */
+
+.provider-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+
+/* Individual provider card */
+
+.provider-card {
+    background-color: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 24px;
+    box-shadow: 0 3px 10px rgba(15, 23, 42, 0.04);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.provider-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.09);
+}
+
+.provider-card h2 {
+    font-size: 20px;
+    color: #0f2942;
+    margin: 18px 0 10px;
+}
+
+
+/* Category label */
+
+.category-badge {
+    display: inline-block;
+    background-color: #e0f2fe;
+    color: #0369a1;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+
+/* Provider location */
+
+.provider-city {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0;
+}
+
+
+/* Loading and empty results */
+
+.status-message {
+    background-color: white;
+    border: 1px dashed #cbd5e1;
+    border-radius: 12px;
+    padding: 32px;
+    text-align: center;
+    color: #64748b;
+}
+
+
+/* API error message */
+
+.error-message {
+    background-color: #fef2f2;
+    color: #b91c1c;
+    border: 1px solid #fecaca;
+    border-radius: 10px;
+    padding: 18px;
+}
+
+
+/* Mobile responsiveness */
+
+@media (max-width: 600px) {
+    .container {
+        padding: 16px;
+    }
+    .page-header {
+        padding: 24px;
+    }
+    .page-header h1 {
+        font-size: 28px;
+    }
+    .filters {
+        flex-direction: column;
+    }
+    .filters input,
+    .filters select {
+        width: 100%;
+    }
+    .provider-grid {
+        grid-template-columns: 1fr;
+    }
+}
