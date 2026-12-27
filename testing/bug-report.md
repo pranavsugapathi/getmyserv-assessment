@@ -3,7 +3,7 @@
 - **Area:** Provider name search
 - **Severity:** Minor (functional usability)
 - **Environment:** Local React frontend with the Express API running
-- **Status:** Fix implemented; final retest to be confirmed
+- **Status:** Fixed — retest passed (confirmed by the author)
 
 ## Steps to reproduce (before the fix)
 
@@ -34,4 +34,4 @@ provider.name.toLowerCase().includes(search.trim().toLowerCase())
 
 ## Retest
 
-Repeat the steps using ` quick`, `quick `, and `QUICK`. Each should return Quick Fix. Confirm the result before marking this report closed.
+The author confirmed the final retest passed using leading whitespace, trailing whitespace and uppercase search input. Quick Fix is returned as expected.
